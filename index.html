@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trattoria Angelino Pasta Wino - Prawdziwa włoska kuchnia</title>
+    <meta name="description" content="Odkryj autentyczną włoską kuchnię w Trattoria Angelino Pasta Wino. Tradycyjne pasty, pizze i wina w eleganckiej atmosferze.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#hero">Angelino</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link">Strona główna</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#about" class="nav-link">O nas</a>
+                <a href="#gallery" class="nav-link">Galeria</a>
+                <a href="#reservation" class="nav-link">Rezerwacje</a>
+                <a href="#contact" class="nav-link">Kontakt</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 data-aos="fade-up">Prawdziwa włoska kuchnia w sercu miasta</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Doświadcz autentycznych smaków Italii w eleganckiej atmosferze Trattoria Angelino</p>
+            <a href="#reservation" class="cta-button" data-aos="fade-up" data-aos-delay="400">Zarezerwuj stolik</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Przewiń w dół</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wnętrze restauracji" loading="lazy">
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h2>O nas</h2>
+                    <p>Trattoria Angelino to miejsce, gdzie tradycja włoskiej kuchni spotyka się z nowoczesną elegancją. Od ponad 15 lat serwujemy autentyczne dania przygotowane według tradycyjnych receptur przekazywanych z pokolenia na pokolenie.</p>
+                    <p>Nasza pasja do doskonałego jedzenia i wina włoskiego sprawia, że każdy posiłek staje się niezapomnianym doświadczeniem. Korzystamy wyłącznie z najwyższej jakości składników, sprowadzanych bezpośrednio z Włoch.</p>
+                    <div class="stats">
+                        <div class="stat" data-aos="fade-up">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Lat doświadczenia</div>
+                        </div>
+                        <div class="stat" data-aos="fade-up" data-aos-delay="100">
+                            <div class="stat-number" data-count="50000">0</div>
+                            <div class="stat-label">Podanych dań</div>
+                        </div>
+                        <div class="stat" data-aos="fade-up" data-aos-delay="200">
+                            <div class="stat-number" data-count="200">0</div>
+                            <div class="stat-label">Różnych win</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 data-aos="fade-up">Nasze Menu</h2>
+            <div class="menu-tabs" data-aos="fade-up" data-aos-delay="200">
+                <button class="tab-button active" data-category="glance">At a Glance</button>
+                <button class="tab-button" data-category="pasta">Pasta</button>
+                <button class="tab-button" data-category="magda">Menu Magdy Gessler</button>
+                <button class="tab-button" data-category="aperitivo">Aperitivo</button>
+                <button class="tab-button" data-category="dolce">Dolce</button>
+            </div>
+            <div class="menu-items">
+                <!-- At a Glance Items -->
+                <div class="menu-category active" id="glance">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-content">
+                            <h3>Carbonara</h3>
+                            <span class="price">46,00 zł</span>
+                            <p>Makaron spaghetti, żółtko, pecorino romano</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <h3>Capelli D'angelo 400g</h3>
+                            <span class="price">47,00 zł</span>
+                            <p>Cienki makaron z mieloną cielęciną, śmietanką, szczypiorkiem oraz parmezanem</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-content">
+                            <h3>Bruschetta Al Pesto Genovese</h3>
+                            <span class="price">30,00 zł</span>
+                            <p>Bruschetta, pesto na bazie Bazyli, czosnku, oliwy, orzeszków pinii i parmezanu</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pasta Items -->
+                <div class="menu-category" id="pasta">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-content">
+                            <h3>Carbonara</h3>
+                            <span class="price">46,00 zł</span>
+                            <p>Makaron spaghetti, żółtko, pecorino romano</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <h3>Polpettine 440g</h3>
+                            <span class="price">46,00 zł</span>
+                            <p>Spaghetti, sos pomidorowy, pulpeciki wołowo – wieprzowe, parmezan</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-content">
+                            <h3>Papardelle Alla Bolognese 400g</h3>
+                            <span class="price">49,00 zł</span>
+                            <p>Papardelle, mięso wołowo-wieprzowe, sos pomidorowy, parmezan</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-content">
+                            <h3>Pomodorini E Burrata 430g</h3>
+                            <span class="price">42,00 zł</span>
+                            <p>Spaghetti, sos pomidorowy, burrata</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-content">
+                            <h3>Cozze</h3>
+                            <span class="price">53,00 zł</span>
+                            <p>Spaghetti, peperoncino, czosnek, pomidorki koktajlowe, wino</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Menu Magdy Gessler Items -->
+                <div class="menu-category" id="magda">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-content">
+                            <h3>Capelli D'angelo 400g</h3>
+                            <span class="price">47,00 zł</span>
+                            <p>Cienki makaron z mieloną cielęciną, śmietanką, szczypiorkiem oraz parmezanem</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <h3>Tagiatelle Alla Norma</h3>
+                            <span class="price">41,00 zł</span>
+                            <p>Makaron tagiatelle, pikantny sos na bazie pieczonego bakłażana, oliwy i passaty pomidorowej, ricotta salata</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-content">
+                            <h3>Gnocchi Al Pesto Genovese 350g</h3>
+                            <span class="price">40,00 zł</span>
+                            <p>Zielone gnocchi podawane z pesto na bazie świeżej bazyli, orzechów pinii, oliwy z oliwek oraz parmezanu</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Aperitivo Items -->
+                <div class="menu-category" id="aperitivo">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-content">
+                            <h3>Bruschetta Al Pesto Genovese</h3>
+                            <span class="price">30,00 zł</span>
+                            <p>Bruschetta, pesto na bazie Bazyli, czosnku, oliwy, orzeszków pinii i parmezanu</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <h3>Bruschetta Classica 250g</h3>
+                            <span class="price">26,00 zł</span>
+                            <p>Pomidorki koktajlowe, rukola, oliwki</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dolce Items -->
+                <div class="menu-category" id="dolce">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-content">
+                            <h3>Tiramisu Classico 145g</h3>
+                            <span class="price">27,00 zł</span>
+                            <p>Espresso, mascarpone, biszkopty, savoiardi</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-content">
+                            <h3>Crema Al Pistacchio 195g</h3>
+                            <span class="price">27,00 zł</span>
+                            <p>Mascarpone / krem pistacjowy / biszkopta</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-content">
+                            <h3>Cannolo Siciliano 100g</h3>
+                            <span class="price">27,00 zł</span>
+                            <p>Chrupiące rurka z ricottą owczą i pistacjami</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specials Section -->
+    <section class="specials">
+        <div class="container">
+            <h2 data-aos="fade-up">Polecane dania</h2>
+            <div class="specials-grid">
+                <div class="special-card" data-aos="fade-up">
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Risotto" loading="lazy">
+                        <div class="overlay">
+                            <h3>Risotto ai Funghi</h3>
+                            <p>Kremowe risotto z grzybami leśnymi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="special-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Osso Buco" loading="lazy">
+                        <div class="overlay">
+                            <h3>Osso Buco</h3>
+                            <p>Klasyczne danie z cielęciny w sosie pomidorowym</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="special-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1551782450-17144efb5723?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bruschetta" loading="lazy">
+                        <div class="overlay">
+                            <h3>Bruschetta</h3>
+                            <p>Chrupiąca bruschetta z pomidorami i bazylią</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 data-aos="fade-up">Galeria</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Restauracja" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Dania" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Pizza" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Wino" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Deser" loading="lazy">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Kuchnia" loading="lazy">
+                </div>
+            </div>
+        </div>
+        <!-- Lightbox Modal -->
+        <div class="lightbox" id="lightbox">
+            <span class="close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-text" data-aos="fade-right">
+                    <h2>Zarezerwuj stolik</h2>
+                    <p>Zapraszamy do rezerwacji stolika online. Wypełnij formularz poniżej, a skontaktujemy się z Tobą w ciągu 24 godzin.</p>
+                </div>
+                <div class="reservation-form" data-aos="fade-left">
+                    <form id="reservation-form">
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Data</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Godzina</label>
+                            <select id="time" name="time" required>
+                                <option value="">Wybierz godzinę</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Liczba gości</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Wybierz liczbę</option>
+                                <option value="1">1 osoba</option>
+                                <option value="2">2 osoby</option>
+                                <option value="3">3 osoby</option>
+                                <option value="4">4 osoby</option>
+                                <option value="5">5 osób</option>
+                                <option value="6">6 osób</option>
+                                <option value="7+">7+ osób</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-button">Wyślij rezerwację</button>
+                        <div id="reservation-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 data-aos="fade-up">Opinie klientów</h2>
+            <div class="testimonial-slider" id="testimonial-slider">
+                <div class="testimonial active" data-aos="fade-up">
+                    <div class="testimonial-content">
+                        <p>"Najlepsza włoska kuchnia w mieście! Atmosfera jest niesamowita, a jedzenie po prostu doskonałe."</p>
+                        <div class="testimonial-author">
+                            <strong>Anna Kowalska</strong>
+                            <span>Regularna klientka</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Trattoria Angelino to moje ulubione miejsce na romantyczną kolację. Wino i pasta są niezrównane."</p>
+                        <div class="testimonial-author">
+                            <strong>Marek Nowak</strong>
+                            <span>Entuzjasta wina</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Świetna obsługa i autentyczne smaki Włoch. Polecam każdemu, kto kocha dobrą kuchnię."</p>
+                        <div class="testimonial-author">
+                            <strong>Ewa Wiśniewska</strong>
+                            <span>Krytyk kulinarny</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-button prev" id="prev-testimonial">&larr;</button>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                <button class="slider-button next" id="next-testimonial">&rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 data-aos="fade-up">Kontakt</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-up">
+                    <div class="contact-item">
+                        <h3>Adres</h3>
+                        <p>ul. Włoska 15<br>Warszawa, 00-001<br>Polska</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Telefon</h3>
+                        <p>+48 123 456 789</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@angelino.pl</p>
+                    </div>
+                    <div class="social-media">
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map" data-aos="fade-up" data-aos-delay="200">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.123456789012!2d21.012345678901234!3d52.2296756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc669a869f01%3A0x72f0be2a88ead3!2sWarszawa!5e0!3m2!1spl!2spl!4v1634567890123!5m2!1spl!2spl" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Godziny otwarcia</h3>
+                    <p>Poniedziałek - Czwartek: 12:00 - 22:00</p>
+                    <p>Piątek - Sobota: 12:00 - 23:00</p>
+                    <p>Niedziela: 13:00 - 21:00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Szybkie linki</h3>
+                    <a href="#hero">Strona główna</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#reservation">Rezerwacje</a>
+                    <a href="#contact">Kontakt</a>
+                </div>
+                <div class="sledz-nas">
+                    <h3>Śledź nas</h3>
+                    <div class="social-media">
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Trattoria Angelino Pasta Wino. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Powrót do góry">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

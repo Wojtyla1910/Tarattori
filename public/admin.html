@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administratora - Rezerwacje</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <main class="admin-container">
+        <header class="admin-header">
+            <div>
+                <h1>Panel Administratora</h1>
+                <p>Lista rezerwacji restauracji</p>
+            </div>
+            <button id="refresh-button" class="refresh-button">Odśwież</button>
+        </header>
+
+        <section id="reservations-list" class="cards-grid">
+            <div class="message" id="loading">Ładowanie rezerwacji...</div>
+        </section>
+    </main>
+
+    <script>
+        const listContainer = document.getElementById('reservations-list');
+        const loadingMessage = document.getElementById('loading');
+        const refreshButton = document.getElementById('refresh-button');
+
+        async function fetchReservations() {
+            try {
+                const response = await fetch('http://localhost:3000/api/reservations');
+                const reservations = await response.json();
+                return reservations;
+            } catch (error) {
+                console.error('Błąd pobierania rezerwacji:', error);
+                return null;
+            }
+        }
+
+        function renderReservations(reservations) {
+            if (!reservations) {
+                listContainer.innerHTML = '<div class="message error">Nie można pobrać rezerwacji.</div>';
+                return;
+            }
+
+            if (reservations.length === 0) {
+                listContainer.innerHTML = '<div class="message">Brak rezerwacji.</div>';
+                return;
+            }
+
+            listContainer.innerHTML = reservations.map(reservation => `
+                <article class="card" data-id="${reservation.id}">
+                    <div class="card-info">
+                        <h2>${reservation.name}</h2>
+                        <p><strong>Data:</strong> ${reservation.date}</p>
+                        <p><strong>Godzina:</strong> ${reservation.time}</p>
+                        <p><strong>Gości:</strong> ${reservation.guests}</p>
+                        <p><strong>Email:</strong> ${reservation.email || '-'}</p>
+                        <p><strong>Telefon:</strong> ${reservation.phone || '-'}</p>
+                    </div>
+                    <button class="delete-button" data-id="${reservation.id}">Usuń</button>
+                </article>
+            `).join('');
+
+            document.querySelectorAll('.delete-button').forEach(button => {
+                button.addEventListener('click', async () => {
+                    const id = button.dataset.id;
+                    await deleteReservation(id);
+                });
+            });
+        }
+
+        async function deleteReservation(id) {
+            const confirmDelete = confirm('Czy na pewno chcesz usunąć tę rezerwację?');
+            if (!confirmDelete) {
+                return;
+            }
+
+            try {
+                const response = await fetch(`http://localhost:3000/api/reservations/${id}`, {
+                    method: 'DELETE'
+                });
+
+                if (!response.ok) {
+                    throw new Error('Błąd serwera');
+                }
+
+                await loadReservations();
+            } catch (error) {
+                console.error('Błąd usuwania rezerwacji:', error);
+                alert('Nie udało się usunąć rezerwacji. Spróbuj ponownie.');
+            }
+        }
+
+        async function loadReservations() {
+            loadingMessage.style.display = 'block';
+            loadingMessage.textContent = 'Ładowanie rezerwacji...';
+            const reservations = await fetchReservations();
+            loadingMessage.style.display = 'none';
+            renderReservations(reservations);
+        }
+
+        refreshButton.addEventListener('click', loadReservations);
+        document.addEventListener('DOMContentLoaded', loadReservations);
+    </script>
+</body>
+</html>

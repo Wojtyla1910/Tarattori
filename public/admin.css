@@ -1,0 +1,139 @@
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #64748b;
+    --primary: #2563eb;
+    --danger: #ef4444;
+    --shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.admin-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px 40px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.admin-header p {
+    margin: 8px 0 0;
+    color: var(--muted);
+}
+
+.refresh-button {
+    border: none;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.18);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.refresh-button:hover {
+    transform: translateY(-2px);
+    background: #1d4ed8;
+}
+
+.cards-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px;
+    background: var(--card);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-info h2 {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+}
+
+.card-info p {
+    margin: 6px 0;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.delete-button {
+    border: none;
+    padding: 12px 18px;
+    background: var(--danger);
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.delete-button:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+}
+
+.message {
+    padding: 28px;
+    text-align: center;
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    color: var(--muted);
+    box-shadow: var(--shadow);
+}
+
+.message.error {
+    color: #b91c1c;
+}
+
+@media (max-width: 720px) {
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .delete-button {
+        width: 100%;
+    }
+}
