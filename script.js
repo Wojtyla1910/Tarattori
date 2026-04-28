@@ -197,7 +197,7 @@ if (reservationForm) {
     submitBtn.disabled = true;
 
     try {
-        const response = await fetch("http://localhost:3000/api/reservations", {
+        const response = await fetch("https://tarattori.onrender.com/api/reservations", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
