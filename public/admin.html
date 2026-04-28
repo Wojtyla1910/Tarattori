@@ -28,7 +28,7 @@
 
         async function fetchReservations() {
             try {
-                const response = await fetch('http://localhost:3000/api/reservations');
+                const response = await fetch('https://tarattori.onrender.com/api/reservations');
                 const reservations = await response.json();
                 return reservations;
             } catch (error) {
