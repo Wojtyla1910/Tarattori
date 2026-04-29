@@ -1,6 +1,7 @@
 
 
 const express = require('express');
+const ADMIN_PASSWORD = "NajlepszaWłoskaKuchnia";
 const cors = require('cors');
 const crypto = require('crypto');
 const fs = require('fs');
@@ -102,6 +103,16 @@ app.delete('/api/reservations/:id', (req, res) => {
   saveReservations(filtered);
 
   res.json({ message: 'Deleted' });
+});
+
+app.post('/api/login', (req, res) => {
+  const { password } = req.body;
+
+  if (password === ADMIN_PASSWORD) {
+    res.json({ success: true });
+  } else {
+    res.status(401).json({ error: 'Złe hasło' });
+  }
 });
 
 app.listen(PORT, () => {

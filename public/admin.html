@@ -22,6 +22,9 @@
     </main>
 
     <script>
+            if (localStorage.getItem('admin') !== 'true') {
+         window.location.href = '/login.html';
+}
         const listContainer = document.getElementById('reservations-list');
         const loadingMessage = document.getElementById('loading');
         const refreshButton = document.getElementById('refresh-button');
