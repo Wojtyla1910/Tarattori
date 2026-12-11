@@ -196,43 +196,15 @@ if (reservationForm) {
     submitBtn.textContent = 'Wysyłanie...';
     submitBtn.disabled = true;
 
-    try {
-        const response = await fetch("https://tarattori.onrender.com/api/reservations", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-                name: data.name,
-                date: data.date,
-                time: data.time,
-                guests: Number(data.guests),
-                email: data.email,
-                phone: data.phone
-            })
-        });
+    // Concept project: the form is demo-only. Nothing is sent or stored.
+    void data;
+    await new Promise(resolve => setTimeout(resolve, 600));
 
-        const result = await response.json();
+    messageBox.textContent = "To projekt koncepcyjny Webbly – formularz działa tylko pokazowo. Rezerwacja nie została wysłana ani zapisana.";
+    messageBox.style.color = "var(--secondary-color)";
 
-        if (response.ok) {
-            messageBox.textContent = "Rezerwacja zapisana!";
-            messageBox.style.color = "green";
-
-            submitBtn.textContent = 'Wysłano!';
-            this.reset();
-        } else {
-            messageBox.textContent = result.error;
-            messageBox.style.color = "red";
-
-            submitBtn.textContent = 'Wyślij rezerwację';
-        }
-
-    } catch (error) {
-        messageBox.textContent = "Błąd połączenia z serwerem";
-        messageBox.style.color = "red";
-
-        submitBtn.textContent = 'Wyślij rezerwację';
-    }
+    submitBtn.textContent = 'Wyślij rezerwację';
+    this.reset();
 
     submitBtn.disabled = false;
 });

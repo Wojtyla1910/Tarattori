@@ -946,3 +946,37 @@ button {
     }
 }
 
+
+/* Concept project label (Webbly) */
+.concept-bar {
+    background: var(--secondary-color);
+    color: #fff;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: center;
+    padding: 0.45rem 1rem;
+}
+
+.concept-bar a,
+.concept-link,
+.footer .sledz-nas a,
+.footer-bottom a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.concept-bar a {
+    white-space: nowrap;
+}
+
+.concept-link {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.concept-note {
+    text-align: center;
+    margin: -1.5rem 0 2rem;
+    opacity: 0.8;
+}

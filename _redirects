@@ -1,0 +1,8 @@
+# Concept project: only the static demo page is public.
+# Server code, data files and project metadata are not part of the demo.
+/server.js            /404  404!
+/reservations.json    /404  404!
+/package.json         /404  404!
+/package-lock.json    /404  404!
+/README.md            /404  404!
+/public/*             /404  404!
