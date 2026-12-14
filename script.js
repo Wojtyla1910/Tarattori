@@ -71,48 +71,6 @@ tabButtons.forEach(button => {
     });
 });
 
-// Animated counters for stats
-function animateCounters() {
-    const counters = document.querySelectorAll('.stat-number');
-    const speed = 200;
-
-    counters.forEach(counter => {
-        const target = +counter.getAttribute('data-count');
-        const increment = target / speed;
-
-        function updateCount() {
-            const count = +counter.innerText;
-            if (count < target) {
-                counter.innerText = Math.ceil(count + increment);
-                setTimeout(updateCount, 1);
-            } else {
-                counter.innerText = target;
-            }
-        }
-
-        updateCount();
-    });
-}
-
-// Trigger counter animation when about section is in view
-const aboutSection = document.querySelector('.about');
-const observerOptions = {
-    threshold: 0.5
-};
-
-const observer = new IntersectionObserver(function(entries) {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            animateCounters();
-            observer.unobserve(entry.target);
-        }
-    });
-}, observerOptions);
-
-if (aboutSection) {
-    observer.observe(aboutSection);
-}
-
 // Gallery lightbox functionality
 const galleryItems = document.querySelectorAll('.gallery-item img');
 const lightbox = document.getElementById('lightbox');

@@ -1,6 +1,6 @@
 # Trattoria Angelino Pasta Wino
 
-A responsive, production-ready website for an Italian restaurant featuring modern design and smooth animations.
+A responsive concept website for an Italian restaurant, designed and built independently by Webbly. It is a portfolio project, not the website of an operating restaurant.
 
 ## Features
 
@@ -54,13 +54,13 @@ trattoria-angelino/
 
 1. **Navbar**: Sticky navigation with smooth scroll
 2. **Hero**: Fullscreen with background image and CTA
-3. **About**: Two-column layout with animated counters
+3. **About**: Two-column layout with three menu highlights
 4. **Menu**: Tabbed interface for different categories
 5. **Specials**: Featured dishes with hover effects
 6. **Gallery**: Masonry-style grid with lightbox
 7. **Reservation**: Styled form with validation
 8. **Testimonials**: Auto-playing slider
-9. **Contact**: Info and embedded map
+9. **Contact**: Project information
 10. **Footer**: Links and hours
 
 ## How to Run
