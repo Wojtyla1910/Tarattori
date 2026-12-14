@@ -1,6 +1,6 @@
 # Trattoria Angelino Pasta Wino
 
-A responsive concept website for an Italian restaurant, designed and built independently by Webbly. It is a portfolio project, not the website of an operating restaurant.
+A responsive concept website for an Italian restaurant, designed and built independently by Webbly. It is a portfolio project, not the official website of any restaurant.
 
 ## Features
 
