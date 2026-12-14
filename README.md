@@ -61,7 +61,7 @@ trattoria-angelino/
 7. **Reservation**: Styled form with validation
 8. **Testimonials**: Auto-playing slider
 9. **Contact**: Project information
-10. **Footer**: Links and hours
+10. **Footer**: Links and project information
 
 ## How to Run
 
