@@ -81,6 +81,7 @@ galleryItems.forEach(item => {
     item.addEventListener('click', function() {
         lightbox.style.display = 'flex';
         lightboxImg.src = this.src;
+        lightboxImg.alt = this.alt;
     });
 });
 
