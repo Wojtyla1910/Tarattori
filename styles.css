@@ -246,6 +246,14 @@ button {
     }
 }
 
+/* The fade-left/fade-right blocks start 100px to the side. Without clipping
+   they widen the page on phones and push the menu icon off screen. */
+.about,
+.reservation {
+    overflow: hidden; /* fallback for browsers without clip */
+    overflow: clip;
+}
+
 /* About Section */
 .about {
     padding: 5rem 0;
@@ -853,7 +861,7 @@ button {
 /* Responsive Design */
 @media (max-width: 768px) {
     .nav-menu {
-        position: fixed;
+        position: absolute; /* relative to the fixed navbar */
         top: 100%;
         left: 0;
         width: 100%;
